@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/Shakthi_Traders/',
+  base: '/SHAKTHI_TRADERS/',
   server: {
     host: '0.0.0.0',
     allowedHosts: true,
